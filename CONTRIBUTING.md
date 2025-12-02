@@ -79,7 +79,7 @@ cp .env.example .env
 
 You are ready to go 🎉.
 
-### Common commands
+### Common commands!
 
 To start server:
 
